@@ -1,0 +1,79 @@
+:root {
+  --tinta: #101828; --suave: #526071; --fondo: #f2f4f7; --borde: #d6dce5;
+  --primario: #2742d9; --oscuro: #1b2fa3; --claro: #e8ecfd; --ambar: #92400e; --ambar-claro: #fef3c7;
+  --cardio: #0e7490; --fuerza: #be123c; --flexibilidad: #4d7c0f; --hiit: #a16207;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--tinta); background: var(--fondo); line-height: 1.5; }
+.contenedor { max-width: 1040px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+h1 { font-size: clamp(1.6rem, 4vw, 2.3rem); line-height: 1.15; margin: 0.5rem 0 0.75rem; }
+h2 { font-size: 1.15rem; margin: 0.4rem 0; }
+a { color: var(--primario); }
+:focus-visible { outline: 3px solid var(--primario); outline-offset: 2px; }
+
+.navbar { position: sticky; top: 0; z-index: 10; background: var(--tinta); }
+.navbar-interno { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; padding-top: 0.75rem; padding-bottom: 0.75rem; }
+.navbar a { color: #fff; text-decoration: none; font-weight: 600; padding: 0.4rem 0.8rem; border-radius: 6px; }
+.navbar a:focus-visible { outline-color: #fff; }
+.logo { font-size: 1.25rem; letter-spacing: -0.02em; font-weight: 800 !important; padding-left: 0 !important; }
+.enlaces { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+.navbar a.active:not(.logo) { background: #fff; color: var(--tinta); }
+.contador { display: inline-block; min-width: 1.4rem; margin-left: 0.4rem; padding: 0 0.4rem; border-radius: 999px; background: var(--ambar-claro); color: var(--ambar); font-size: 0.8rem; text-align: center; }
+
+.btn { display: inline-block; border: 2px solid var(--primario); cursor: pointer; font: inherit; font-weight: 600; text-decoration: none; padding: 0.5rem 1rem; border-radius: 6px; background: var(--primario); color: #fff; white-space: nowrap; }
+.btn:hover:not(:disabled) { background: var(--oscuro); border-color: var(--oscuro); }
+.btn:disabled { opacity: 0.55; cursor: not-allowed; }
+.btn-claro { background: #fff; border-color: #fff; color: var(--oscuro); }
+.btn-claro:hover:not(:disabled) { background: var(--claro); border-color: var(--claro); }
+.btn-borde { background: transparent; border-color: #fff; color: #fff; }
+.btn-borde:hover:not(:disabled) { background: rgba(255, 255, 255, 0.15); border-color: #fff; }
+.btn-borde-oscuro { background: transparent; color: var(--primario); }
+.btn-borde-oscuro:hover:not(:disabled) { background: var(--claro); border-color: var(--primario); }
+
+.hero { background: var(--primario); color: #fff; border-radius: 10px; padding: 3rem 1.5rem; }
+.hero p { max-width: 34rem; font-size: 1.1rem; }
+.acciones { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
+
+.tarjeta { background: #fff; border: 1px solid var(--borde); border-radius: 10px; padding: 1.25rem; }
+.grilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1rem; }
+.entrenamiento { display: flex; flex-direction: column; gap: 0.35rem; align-items: flex-start; }
+.entrenamiento .btn { margin-top: auto; }
+.cat-cardio { border-left: 6px solid var(--cardio); } .cat-cardio .categoria { color: var(--cardio); }
+.cat-fuerza { border-left: 6px solid var(--fuerza); } .cat-fuerza .categoria { color: var(--fuerza); }
+.cat-flexibilidad { border-left: 6px solid var(--flexibilidad); } .cat-flexibilidad .categoria { color: var(--flexibilidad); }
+.cat-hiit { border-left: 6px solid var(--hiit); } .cat-hiit .categoria { color: var(--hiit); }
+.categoria { margin: 0; font-weight: 700; font-size: 0.9rem; }
+.meta { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin: 0.15rem 0 0.5rem; color: var(--suave); font-size: 0.9rem; }
+.chips { list-style: none; padding: 0; margin: 0.5rem 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.chips li { background: var(--claro); color: var(--oscuro); padding: 0.2rem 0.7rem; border-radius: 999px; font-size: 0.85rem; font-weight: 600; }
+
+.filtros { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1rem 0; }
+.filtros label { display: flex; flex-direction: column; gap: 0.25rem; font-size: 0.9rem; font-weight: 600; flex: 1 1 200px; max-width: 280px; }
+input, select { font: inherit; padding: 0.5rem 0.65rem; border: 1px solid #b6c0cd; border-radius: 6px; background: #fff; }
+
+.volver { display: inline-block; margin: 0 0 0.5rem; }
+.tabla-scroll { overflow-x: auto; background: #fff; border: 1px solid var(--borde); border-radius: 10px; }
+table { width: 100%; border-collapse: collapse; min-width: 420px; }
+th, td { text-align: left; padding: 0.65rem 0.9rem; border-bottom: 1px solid var(--borde); }
+th { font-size: 0.85rem; color: var(--suave); }
+tbody tr:last-child td { border-bottom: 0; }
+td:not(:first-child), th:not(:first-child) { text-align: right; }
+
+.lista { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 0.75rem; }
+.opcion { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.opcion h2 { margin: 0.1rem 0; }
+.opcion-accion { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.completado { background: #f3f8ee; }
+.completado h2 { text-decoration: line-through; text-decoration-thickness: 1px; }
+.resumen { margin-top: 1.5rem; display: flex; flex-direction: column; align-items: flex-start; gap: 0.35rem; }
+.resumen p { margin: 0; }
+.total { font-size: 1.2rem; font-weight: 700; color: var(--ambar); }
+
+.estado { text-align: center; padding: 2rem 1rem; }
+.spinner { width: 2.2rem; height: 2.2rem; margin: 0 auto 0.5rem; border: 4px solid var(--claro); border-top-color: var(--primario); border-radius: 50%; animation: giro 0.9s linear infinite; }
+@keyframes giro { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .spinner { animation-duration: 3s; } }
+.alerta { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; border-radius: 10px; padding: 1rem; }
+.pie { text-align: center; color: var(--suave); font-size: 0.85rem; padding: 1.5rem 1rem; }
+
+@media (max-width: 700px) { .opcion-accion { width: 100%; } .opcion-accion .btn { flex: 1; } }
