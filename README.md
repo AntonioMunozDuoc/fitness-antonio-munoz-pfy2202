@@ -9,7 +9,7 @@ Aplicación para registrar y seguir planes de ejercicio, hecha con **React 18, V
 
 ## Enlaces
 
-- **Repositorio:** https://github.com/AntonioMunozDuoc/Exp3_S8_Frontend_II
+- **Repositorio:** https://github.com/AntonioMunozDuoc/fitness-antonio-munoz-pfy2202
 
 ## Backend mock (MSW)
 
