@@ -10,6 +10,7 @@ Aplicación para registrar y seguir planes de ejercicio, hecha con **React 18, V
 ## Enlaces
 
 - **Repositorio:** https://github.com/AntonioMunozDuoc/fitness-antonio-munoz-pfy2202
+- **Sitio publicado (GitHub Pages):** https://antoniomunozduoc.github.io/fitness-antonio-munoz-pfy2202/
 
 ## Backend mock (MSW)
 
@@ -101,3 +102,13 @@ Resultado de `npm run test:coverage`: **11 suites, 44 pruebas, todas aprobadas**
 ## Linting
 
 `eslint.config.js` (ESLint 9, formato *flat config*) combina `@eslint/js`, `eslint-plugin-react` y `eslint-plugin-react-hooks`, y agrega reglas propias: `eqeqeq`, `no-var`, `prefer-const`, `no-console` (advertencia) y `no-unused-vars`. Las pruebas de Jest y Cypress tienen sus propios globals. `npm run lint:fix` corrige automáticamente lo que se pueda.
+
+## Evidencia
+
+### Cobertura de pruebas unitarias (Jest)
+
+![Cobertura Jest](docs/cobertura.png)
+
+### Pruebas E2E (Cypress)
+
+![Pruebas E2E Cypress](docs/cypress.png)
